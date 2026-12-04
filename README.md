@@ -117,11 +117,6 @@ IoT navigation using ESP32-S3-CAM, object detection and real-time device communi
 <!-- NEXT PROJECT 2 -->
 
 </td>
-<td width="33%" valign="top">
-
-<!-- NEXT PROJECT 3 -->
-
-</td>
 </tr>
 </table>
 
